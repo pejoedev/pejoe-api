@@ -1,0 +1,35 @@
+{
+  "name": "@pejoe/ssh-edge",
+  "version": "1.0.0",
+  "description": "SSH-based multi-user chat server",
+  "main": "dist/server.js",
+  "scripts": {
+    "dev": "nodemon --exec ts-node src/server.ts",
+    "start": "node dist/server.js",
+    "build": "tsc -p tsconfig.json",
+    "lint": "eslint src --ext .ts",
+    "type-check": "tsc --noEmit"
+  },
+  "keywords": [
+    "ssh",
+    "chat",
+    "real-time"
+  ],
+  "author": "",
+  "license": "MIT",
+  "dependencies": {
+    "ioredis": "^5.3.2",
+    "lodash.escape": "^4.0.1",
+    "p-limit": "^5.0.0",
+    "ssh2": "^1.15.0",
+    "uuid": "^9.0.1"
+  },
+  "devDependencies": {
+    "@types/lodash.escape": "^4.0.9",
+    "@types/node": "^20.10.6",
+    "@types/uuid": "^10.0.0",
+    "nodemon": "^3.0.2",
+    "ts-node": "^10.9.2",
+    "typescript": "^5.3.3"
+  }
+}
